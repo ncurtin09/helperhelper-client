@@ -12,7 +12,7 @@ A small Python client for the Helper Helper API to list opportunities, fetch det
 Get your token (hhtoken in cookies), find the surveys your organization requires, then use the `HelperAgent` class in `main.py`:
 
 ```python
-from main import HelperAgent
+from helperclient import HelperAgent
 
 agent = HelperAgent("YOUR_AUTH_CODE", []) #token, survey
 ops = agent.getOpportunities()
