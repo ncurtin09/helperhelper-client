@@ -14,7 +14,7 @@ Get your token (hhtoken in cookies), find the surveys your organization requires
 ```python
 from helperclient import HelperAgent
 
-agent = HelperAgent("YOUR_AUTH_CODE", []) #token, survey
+agent = HelperAgent("YOUR_AUTH_CODE", []) #token, survey(s)
 ops = agent.getOpportunities()
 print(ops)
 
